@@ -66,6 +66,19 @@ To demonstrate end-to-end full-stack capability by building a **multi-user, real
 - 🧠 Showcased strong **problem-solving and full-stack integration** skills  
 
 ---
+## 🕒 Time Spent on the Project
+
+| Phase | Task | Duration |
+|--------|------|-----------|
+| **Phase 1** | Canvas setup and tool creation (brush, eraser, color picker) | ⏱️ 6 hours |
+| **Phase 2** | WebSocket server setup and real-time synchronization | ⏱️ 7 hours |
+| **Phase 3** | Global undo/redo implementation with shared operation stack | ⏱️ 5 hours |
+| **Phase 4** | UI/UX design — glassmorphism styling, sidebar animation | ⏱️ 4 hours |
+| **Phase 5** | Advanced tools: text, pen variations, export & print features | ⏱️ 6 hours |
+| **Phase 6** | Testing across multiple users and latency optimization | ⏱️ 3 hours |
+| **Phase 7** | Documentation (`README.md`, `ARCHITECTURE.md`) and cleanup | ⏱️ 2 hours |
+| **Total Duration** | — | 🕔 **33 hours (≈ 4.5 days)** |
+
 
 ## 🧠 Architecture Summary
 
